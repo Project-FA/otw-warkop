@@ -1,0 +1,224 @@
+{
+  "duration": 77.33,
+  "fps": 30,
+  "total_frames": 2320,
+  "phrases": [
+    {
+      "s": 0.0,
+      "e": 3.833,
+      "f0": 0,
+      "f1": 115,
+      "text": "Di Indonesia, \"OTW\" itu bukan berarti lagi di jalan."
+    },
+    {
+      "s": 3.833,
+      "e": 6.254,
+      "f0": 115,
+      "f1": 188,
+      "text": "Itu cuma bahasa halus dari: \"Sori,"
+    },
+    {
+      "s": 6.254,
+      "e": 8.338,
+      "f0": 188,
+      "f1": 250,
+      "text": "gua baru sadar kita ada janji.\""
+    },
+    {
+      "s": 8.338,
+      "e": 10.019,
+      "f0": 250,
+      "f1": 301,
+      "text": "Malam Minggu jam tujuh,"
+    },
+    {
+      "s": 10.019,
+      "e": 12.978,
+      "f0": 301,
+      "f1": 389,
+      "text": "Riko janjian ngopi sama Dani di warkop."
+    },
+    {
+      "s": 12.978,
+      "e": 15.869,
+      "f0": 389,
+      "f1": 476,
+      "text": "Lagi scroll HP, masuk chat: \"Bro, di mana?\""
+    },
+    {
+      "s": 15.869,
+      "e": 18.223,
+      "f0": 476,
+      "f1": 547,
+      "text": "Tanpa dosa, Riko bales: \"OTW nih,"
+    },
+    {
+      "s": 18.223,
+      "e": 21.989,
+      "f0": 547,
+      "f1": 660,
+      "text": "bentar lagi nyampe.\" (jeda 0,5 detik) Padahal aslinya,"
+    },
+    {
+      "s": 21.989,
+      "e": 24.14,
+      "f0": 660,
+      "f1": 724,
+      "text": "dia masih koloran di kasur."
+    },
+    {
+      "s": 24.14,
+      "e": 27.435,
+      "f0": 724,
+      "f1": 823,
+      "text": "Baju belum milih, kunci motor entah di mana."
+    },
+    {
+      "s": 27.435,
+      "e": 29.991,
+      "f0": 823,
+      "f1": 900,
+      "text": "Detik itu juga, mode panik aktif."
+    },
+    {
+      "s": 29.991,
+      "e": 33.286,
+      "f0": 900,
+      "f1": 999,
+      "text": "Nggak sempat mandi—cukup cuci muka, sikat gigi,"
+    },
+    {
+      "s": 33.286,
+      "e": 35.639,
+      "f0": 999,
+      "f1": 1069,
+      "text": "sama semprot parfum lima kali."
+    },
+    {
+      "s": 35.639,
+      "e": 38.799,
+      "f0": 1069,
+      "f1": 1164,
+      "text": "Sambil loncat-loncat pakai kaus kaki sebelah,"
+    },
+    {
+      "s": 38.799,
+      "e": 41.893,
+      "f0": 1164,
+      "f1": 1257,
+      "text": "dia nge-chat: \"Macet banget nih, lampu merah.\""
+    },
+    {
+      "s": 41.893,
+      "e": 45.322,
+      "f0": 1257,
+      "f1": 1360,
+      "text": "Lima menit kemudian, baru manasin motor di teras,"
+    },
+    {
+      "s": 45.322,
+      "e": 47.474,
+      "f0": 1360,
+      "f1": 1424,
+      "text": "dia nekat kirim update: \"Aman,"
+    },
+    {
+      "s": 47.474,
+      "e": 51.643,
+      "f0": 1424,
+      "f1": 1549,
+      "text": "udah kelihatan warkopnya.\" Padahal keluar gang aja belum."
+    },
+    {
+      "s": 51.643,
+      "e": 54.265,
+      "f0": 1549,
+      "f1": 1628,
+      "text": "Sampai warkop, Riko lari ngos-ngosan,"
+    },
+    {
+      "s": 54.265,
+      "e": 56.148,
+      "f0": 1628,
+      "f1": 1684,
+      "text": "siap pasang muka melas."
+    },
+    {
+      "s": 56.148,
+      "e": 57.628,
+      "f0": 1684,
+      "f1": 1729,
+      "text": "Tapi pas masuk..."
+    },
+    {
+      "s": 57.628,
+      "e": 59.242,
+      "f0": 1729,
+      "f1": 1777,
+      "text": "meja mereka kosong."
+    },
+    {
+      "s": 59.242,
+      "e": 60.317,
+      "f0": 1777,
+      "f1": 1810,
+      "text": "(jeda 0,8 detik)"
+    },
+    {
+      "s": 60.317,
+      "e": 63.142,
+      "f0": 1810,
+      "f1": 1894,
+      "text": "Riko langsung nge-chat: \"Bro, lu di mana?\""
+    },
+    {
+      "s": 63.142,
+      "e": 64.957,
+      "f0": 1894,
+      "f1": 1949,
+      "text": "Dani malah video call."
+    },
+    {
+      "s": 64.957,
+      "e": 65.697,
+      "f0": 1949,
+      "f1": 1971,
+      "text": "Di layar,"
+    },
+    {
+      "s": 65.697,
+      "e": 68.588,
+      "f0": 1971,
+      "f1": 2058,
+      "text": "dia lagi santai pakai kolor di kasur sambil"
+    },
+    {
+      "s": 68.588,
+      "e": 71.48,
+      "f0": 2058,
+      "f1": 2144,
+      "text": "makan mi—tapi background-nya foto warkop,"
+    },
+    {
+      "s": 71.48,
+      "e": 73.228,
+      "f0": 2144,
+      "f1": 2197,
+      "text": "kepalanya pakai helm."
+    },
+    {
+      "s": 73.228,
+      "e": 74.304,
+      "f0": 2197,
+      "f1": 2229,
+      "text": "(jeda 0,5 detik)"
+    },
+    {
+      "s": 74.304,
+      "e": 77.33,
+      "f0": 2229,
+      "f1": 2320,
+      "text": "\"Udah di meja nih bro, lagi pesenin kopi lu.\""
+    }
+  ]
+}
